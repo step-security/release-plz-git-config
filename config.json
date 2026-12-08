@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "release-plz/git-config",
+    "synced_tag": "v0.1.2",
+    "synced_commit": "59144859caf016f8b817a2ac9b051578729173c4",
+    "archived": false
+  }
+}
